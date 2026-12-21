@@ -1,6 +1,5 @@
 # 🌊 AquaTherm Sudbury 
 
-Description of the app ...
 **An Explainable Machine Learning & Pharmacological Triage Platform for Climate-Driven Cyanobacteria Blooms and Heat-Hydration Safety**
 
 *AquaTherm Sudbury* is a "One Health" environmental and clinical decision-support system built in Python and Streamlit. It addresses two interconnected public health risks triggered by extreme summer heatwaves in Greater Sudbury: **toxic blue-green algae (cyanobacteria) blooms** in municipal watersheds and **medication-induced heat stroke** in vulnerable residents.
