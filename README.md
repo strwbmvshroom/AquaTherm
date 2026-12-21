@@ -6,7 +6,7 @@
 
 ## Demo App
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)]([https://app-starter-kit.streamlit.app/](https://aquatherm-sudbury.streamlit.app/))
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://aquatherm-sudbury.streamlit.app/))
 
 ## GitHub Codespaces
 
