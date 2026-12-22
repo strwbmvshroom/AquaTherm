@@ -4,5 +4,5 @@ import pandas as pd
 st.title('🌊 AquaTherm Sudbury: ML Watershed Forecasting & Clinical Hydration Triage')
 st.info('Integrated One-Health Decision Support for Greater Sudbury Watersheds & Vulnerable Residents')
 
-df = pd.read_csv('https://raw.githubusercontent.com/strwbmvshroom/AquaTherm/refs/heads/master/LPP_Total_Phosphorus_2025.csv')
-df
+df = pd.read_csv('https://raw.githubusercontent.com/strwbmvshroom/AquaTherm/refs/heads/master/LPP_Total_Phosphorus_2025.csv', encoding 'latin1')
+st.dataframe(df.head(50))
