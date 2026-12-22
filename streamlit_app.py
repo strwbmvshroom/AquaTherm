@@ -11,6 +11,9 @@ with st.expander('Sudbury Lakes Data'):
   sudbury_df = df[df['Township'].str.upper().str.contains('|'.join(lakes_township), na=False)]
   st.write(f"Showing {len(sudbury_df)} Greater Sudbury lake records:")
   st.dataframe(sudbury_df.astype(str))
+
+with st.expander('Sudbury Lakes Phosphorus Levels')
+  st.line_chart(data = df, x = Lake Name, y = Total Phosphorus 2 (ug/L), color = 'Lake Name', width = 'stretch', height = "content", use_container_width = True, alt = None) 
                
   
                 
