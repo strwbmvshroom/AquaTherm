@@ -10,7 +10,7 @@ with st.expander('Sudbury Lakes Data'):
   sudbury_lakes = ['LONG', 'RAMSEY', 'WANAPITEI', 'NEPAHWIN', 'KELLY']
   sudbury_df = df[df['Lake Name'].str.upper().str.contains('|'.join(sudbury_lakes), na=False)]
   st.write(f"Showing {len(sudbury_df)} Greater Sudbury lake records:")
-  st.dataframe(sudbury_df)
+  st.dataframe(grades_df.astype(str))
                
   
                 
