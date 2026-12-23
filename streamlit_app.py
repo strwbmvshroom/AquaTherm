@@ -5,6 +5,11 @@ st.title('🌊 AquaTherm Sudbury')
 
 st.info('Integrated One-Health Decision Support for Greater Sudbury Watersheds & Vulnerable Residents')
 
+st.header('Our Mission')
+with st.container(border = True)
+  st.write('**The Core Purpose: ** Bridging environmental watershed monitoring with clinical pharmacology to protect Greater Sudbury residents from overlapping summer heatwaves and toxic cyanobacteria blooms.')
+  st.write('Equipping **Public Health Sudbury & Districts** planners and **community care teams** (pharmacists, nurses, and caregivers) with real-time algae risk forecasts, safe filtration guidance, and medication-aware hydration protocols.')
+
 st.header('What are Cyanobacterial Blooms?')
 with st.container(border = True):
   st.write('Cyanobacterial blooms are a rapid overgrowth of photosynthetic bacteria in water that can produce harmful toxins (cyanotoxins), which are dangerous to the kidneys, liver, and other organ systems.')
