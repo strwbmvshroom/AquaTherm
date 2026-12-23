@@ -7,9 +7,9 @@ linkColor = "#3d3a2a"
 borderColor = "#d3d2ca"
 showWidgetBorder = true
 baseRadius = "0.6rem"
-font = "Space Grotesk:https://googleapis.com"
-headingFont = "Space Grotesk:https://googleapis.com"
-codeFont = "Space Mono:https://googleapis.com"
+font = "serif"
+headingFont = "serif"
+codeFont = "monospace"
 codeBackgroundColor = "#ecebe4"
 showSidebarBorder = true
 
