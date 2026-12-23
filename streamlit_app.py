@@ -5,19 +5,6 @@ st.title('🌊 AquaTherm Sudbury')
 
 st.info('Integrated One-Health Decision Support for Greater Sudbury Watersheds & Vulnerable Residents')
 
-with st.expander('Sudbury Lakes Data'):
-  st.write('**Raw Phosphorus Levels**')
-  df = pd.read_csv('https://raw.githubusercontent.com/strwbmvshroom/AquaTherm/refs/heads/master/LPP_Total_Phosphorus_2025.csv', encoding = 'latin1')
-  lakes_township = ['SUDBURY', 'BRODER', 'MCKIM', 'WATERS', 'MACLENNAN', 'EDEN']
-  sudbury_df = df[df['Township'].str.upper().str.contains('|'.join(lakes_township), na=False)]
-  main_lakes = ['RAMSEY', 'KELLY', 'NEPAHWIN', 'LONG']
-  mainLakes_df = sudbury_df[sudbury_df['Lake Name'].str.upper().str.contains('|'.join(main_lakes), na=False)]
-  st.write(f"Showing {len(mainLakes_df)} Greater Sudbury lake records:")
-  st.dataframe(mainLakes_df.astype(str))
-
-with st.expander('Sudbury Lakes Phosphorus Levels'):
-  st.line_chart(data = mainLakes_df, x = 'Date', y = 'Total Phosphorus 1 (ug/L)', color = 'Lake Name', width = 'stretch', use_container_width = True) 
-
 with st.sidebar:
   with st.container(border = True):
     st.header('🌡️ Group 1: Watershed and Heat Conditions')
@@ -45,6 +32,20 @@ st.info('Change the selected lake to view the Phosphorus Level trends overtime.'
 lake_phosphorus['Total Phosphorus 1 (ug/L)'] = numeric_col    
 lake_phosphorus['Date'] = pd.to_datetime(lake_phosphorus['Date'])    
 st.line_chart(data = lake_phosphorus, x = 'Date', y = 'Total Phosphorus 1 (ug/L)', color = 'Lake Name', use_container_width = True)   
+
+st.header('Raw Phosphorus Data and Charts')
+with st.expander('Sudbury Lakes Data'):
+  st.write('**Raw Phosphorus Levels**')
+  df = pd.read_csv('https://raw.githubusercontent.com/strwbmvshroom/AquaTherm/refs/heads/master/LPP_Total_Phosphorus_2025.csv', encoding = 'latin1')
+  lakes_township = ['SUDBURY', 'BRODER', 'MCKIM', 'WATERS', 'MACLENNAN', 'EDEN']
+  sudbury_df = df[df['Township'].str.upper().str.contains('|'.join(lakes_township), na=False)]
+  main_lakes = ['RAMSEY', 'KELLY', 'NEPAHWIN', 'LONG']
+  mainLakes_df = sudbury_df[sudbury_df['Lake Name'].str.upper().str.contains('|'.join(main_lakes), na=False)]
+  st.write(f"Showing {len(mainLakes_df)} Greater Sudbury lake records:")
+  st.dataframe(mainLakes_df.astype(str))
+
+with st.expander('Sudbury Lakes Phosphorus Levels'):
+  st.line_chart(data = mainLakes_df, x = 'Date', y = 'Total Phosphorus 1 (ug/L)', color = 'Lake Name', width = 'stretch', use_container_width = True) 
                 
 
   
