@@ -8,7 +8,7 @@ st.info('Integrated One-Health Decision Support for Greater Sudbury Watersheds &
 st.header('What are Cyanobacterial Blooms?')
 with st.container(border = True):
   st.write('Cyanobacterial blooms are a rapid overgrowth of photosynthetic bacteria in water that can produce harmful toxins (cyanotoxins), which are considered toxic to the kidneys and liver.')
-  st.write('They frequently arise from excess nutrients, especially phosphorus from fertilizer runoff, lawn care, and wastewater. They work in combination with warm, calm, sunlit water—most common in late summer or early fall, though blooms can shift with wind and waves')
+  st.write('They frequently arise from excess nutrients, especially phosphorus (exceeding 20µg/L) from fertilizer runoff, lawn care, and wastewater. They work in combination with warm, calm, sunlit water—most common in late summer or early fall, though blooms can shift with wind and waves')
   st.write('⚠️ WARNING: Boiling water affected by cyanobacterial (blue-green algae) blooms does not make it safe to drink or cook with, and can actually make things worse. Heat kills bacteria and germs, but breaking open cyanobacteria cells can spill stored toxins into the water that are resistant to heat.')
   st.image("https://www.lgsonic.com/wp-content/uploads/cyanobacterial-blooms.jpg", caption = "Cyanobacterial bloom. Source: LG Sonic (https://www.lgsonic.com/cyanobacterial-blooms/)", width = "stretch")
 
