@@ -1,3 +1,11 @@
+[server]
+enableStaticServing = true  # This lets Streamlit serve your custom fonts
+
+# Define your custom font families
+[[theme.fontFaces]]
+family = "SpaceGrotesk"  # Main body font - clean, modern sans-serif
+url = "app/static/SpaceGrotesk-VariableFont_wght.ttf"
+
 [[theme.fontFaces]]
 family = "SpaceGroteskHeader"  # Headers get their own weight
 url = "app/static/SpaceGrotesk-SemiBold.ttf"
