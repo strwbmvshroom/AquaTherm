@@ -12,6 +12,8 @@ headingFont = "serif"
 codeFont = "monospace"
 codeBackgroundColor = "#ecebe4"
 showSidebarBorder = true
+blueBackgroundColor = "#e8e3d9"
+blueTextColor = "#3d3a2a"
 
 [theme.sidebar]
 backgroundColor = "#e8e7dd"
