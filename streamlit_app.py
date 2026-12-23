@@ -33,10 +33,10 @@ with st.sidebar:
     humidity = st.slider('Air Humidex/Heatwave Humidex (°C)', 18.0, 42.0)
     st.slider('7-Day Rainfall Runoff (mm)', 0.0, 65.0)
   
-   with st.container(border = True):
-    st.header('🏥 Group 2: Resident/Clinical Patient Profile')
-    st.sidebar.slider('Age', 1, 105)
-    st.slider('Neighborhood Tree Canopy Coverage (%)', 5, 60)
+  with st.container(border = True):
+   st.header('🏥 Group 2: Resident/Clinical Patient Profile')
+   st.sidebar.slider('Age', 1, 105)
+   st.slider('Neighborhood Tree Canopy Coverage (%)', 5, 60)
                
   
                 
