@@ -1,7 +1,6 @@
 import streamlit as st
 import pandas as pd
 
-with st.container(border = True):
   st.title('🌊 AquaTherm Sudbury')
 
 st.info('Integrated One-Health Decision Support for Greater Sudbury Watersheds & Vulnerable Residents')
