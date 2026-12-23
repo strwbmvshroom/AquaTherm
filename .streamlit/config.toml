@@ -16,3 +16,4 @@ showSidebarBorder = true
 [theme.sidebar]
 backgroundColor = "#e8e7dd"
 secondaryBackgroundColor = "#ecebe3"
+
