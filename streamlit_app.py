@@ -35,13 +35,15 @@ with st.sidebar:
     humidity = st.slider('Air Humidex/Heatwave Humidex (°C)', 18.0, 42.0)
     st.slider('7-Day Rainfall Runoff (mm)', 0.0, 65.0)
     
-st.line_chart(data = lake_phosphorus, x = 'Date', y = numeric_col, color = 'Lake Name', width = 'stretch', use_container_width = True) 
+lake_phosphorus['Total Phosphorus 1 (ug/L)'] = numeric_col    
+lake_phosphorus['Date'] = pd.to_datetime(lake_phosphorus['Date'])    
+st.line_chart(data = lake_phosphorus, x = 'Date', y = 'Total Phosphorus 1 (ug/L)', color = 'Lake Name', use_container_width = True) 
 
-  with st.container(border = True):
-   st.header('🏥 Group 2: Resident/Clinical Patient Profile')
-   st.slider('Age', 1, 105)
-   st.slider('Neighborhood Tree Canopy Coverage (%)', 5, 60)
-   st.multiselect('Active Medications (Select all that apply)', ('Diuretics', 'Beta-Blockers', 'SSRIs', 'Anticholinergics'))
+with st.container(border = True):
+  st.header('🏥 Group 2: Resident/Clinical Patient Profile')
+  st.slider('Age', 1, 105)
+  st.slider('Neighborhood Tree Canopy Coverage (%)', 5, 60)
+  st.multiselect('Active Medications (Select all that apply)', ('Diuretics', 'Beta-Blockers', 'SSRIs', 'Anticholinergics'))
   
 
                
