@@ -9,6 +9,9 @@ showWidgetBorder = true
 baseRadius = "0.6rem"             
 codeBackgroundColor = "#ecebe4"
 showSidebarBorder = true
+font = "sans serif"
+headingFont = "sans serif"
+codeFont = "monospace"
 
 [theme.sidebar]
 backgroundColor = "#e8e7dd"        
