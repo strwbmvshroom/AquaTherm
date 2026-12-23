@@ -28,9 +28,10 @@ with st.sidebar:
   else:
     st.write(round(avg_phos, 1))
   
-  st.slider('7-Day Rainfall Runoff (mm)', 0.0, 65.0)
   surface_water_temp = st.slider('Surface Water Temperature (°C)', 14.0, 30.0)
   humidity = st.slider('Air Humidex/Heatwave Humidex (°C)', 18.0, 42.0)
+  st.slider('7-Day Rainfall Runoff (mm)', 0.0, 65.0)
+  
 
   st.header('Group 2: Resident/Clinical Patient Profile')
                
