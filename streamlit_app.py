@@ -34,6 +34,8 @@ with st.sidebar:
   
 
   st.header('Group 2: Resident/Clinical Patient Profile')
+  st.sidebar.numer_input('Age', 1, 105)
+  st.slider('Neighborhood Tree Canopy Coverage (%)', 5, 60)
                
   
                 
