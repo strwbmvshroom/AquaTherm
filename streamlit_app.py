@@ -16,6 +16,9 @@ with st.expander('Sudbury Lakes Data'):
 
 with st.expander('Sudbury Lakes Phosphorus Levels'):
   st.line_chart(data = df, x = 'Date', y = 'Total Phosphorus 2 (ug/L)', color = 'Lake Name', width = 'stretch', use_container_width = True) 
+
+with st.sidebar:
+  st.header('Group 1: Watershed and Heat Conditions')
                
   
                 
