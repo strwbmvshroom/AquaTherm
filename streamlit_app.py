@@ -19,7 +19,10 @@ with st.expander('Sudbury Lakes Phosphorus Levels'):
 
 with st.sidebar:
   st.header('Group 1: Watershed and Heat Conditions')
-  Lake = st.selectbox('Your Nearest Sudbury Lake', ('Ramsey Lake', 'Kelly Lake', 'Wannapitae Lake', 'Long Lake'))
+  lake = st.selectbox('Your Nearest Sudbury Lake', ('Ramsey Lake', 'Kelly Lake', 'Wannapitae Lake', 'Long Lake'))
+  surface_water_temp = st.slider('Surface Water Temperature (°C)', 14.0, 30.0)
+
+  st.header('Group 2: Resident/Clinical Patient Profile')
                
   
                 
