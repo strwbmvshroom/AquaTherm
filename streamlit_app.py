@@ -17,7 +17,7 @@ with st.expander('Sudbury Lakes Data'):
   st.dataframe(mainLakes_df.astype(str))
 
 with st.expander('Sudbury Lakes Phosphorus Levels'):
-  st.line_chart(data = df, x = 'Date', y = 'Total Phosphorus 2 (ug/L)', color = 'Lake Name', width = 'stretch', use_container_width = True) 
+  st.line_chart(data = mainLakes_df, x = 'Date', y = 'Total Phosphorus 2 (ug/L)', color = 'Lake Name', width = 'stretch', use_container_width = True) 
 
 with st.sidebar:
   with st.container(border = True):
