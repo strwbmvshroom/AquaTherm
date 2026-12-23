@@ -1,7 +1,7 @@
 import streamlit as st
 import pandas as pd
 
-  st.title('🌊 AquaTherm Sudbury')
+st.title('🌊 AquaTherm Sudbury')
 
 st.info('Integrated One-Health Decision Support for Greater Sudbury Watersheds & Vulnerable Residents')
 
