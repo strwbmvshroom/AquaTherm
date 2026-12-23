@@ -24,7 +24,7 @@ with st.sidebar:
     lake_phosphorus = sudbury_df[sudbury_df['Lake Name'].str.upper().str.contains(selected_lake, na=False)]
     numeric_col = pd.to_numeric(lake_phosphorus['Total Phosphorus 1 (ug/L)'], errors = 'coerce')
     avg_phos = numeric_col.mean()
-    
+    st.write('Lake Phosphorus Levels')
     if pd.isna(avg_phos):
         st.write('No reading recorded')
     else:
