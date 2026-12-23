@@ -6,19 +6,17 @@ st.title('🌊 AquaTherm Sudbury')
 st.info('Integrated One-Health Decision Support for Greater Sudbury Watersheds & Vulnerable Residents')
 
 st.header('Our Mission 🎯')
-with st.expander("AquaTherm's Core Mission"):
-  with st.container(border = True):
-    st.write('**The Core Purpose:** Bridging environmental watershed monitoring with clinical pharmacology to protect Greater Sudbury residents from overlapping summer heatwaves and toxic cyanobacteria blooms.')
-    st.write('Equipping **Public Health Sudbury & Districts** planners and **community care teams** (pharmacists, nurses, and caregivers) with real-time algae risk forecasts, safe filtration guidance, and medication-aware hydration protocols.')
+with st.container(border = True):
+  st.write('**The Core Purpose:** Bridging environmental watershed monitoring with clinical pharmacology to protect Greater Sudbury residents from overlapping summer heatwaves and toxic cyanobacteria blooms.')
+  st.write('Equipping **Public Health Sudbury & Districts** planners and **community care teams** (pharmacists, nurses, and caregivers) with real-time algae risk forecasts, safe filtration guidance, and medication-aware hydration protocols.')
 
 st.header('What are Cyanobacterial Blooms? 🦠')
-with st.expander("Information on Cyanobacterial Blooms"):
-  with st.container(border = True):
+with st.container(border = True):
     st.write('Cyanobacterial blooms are a rapid overgrowth of photosynthetic bacteria in water that can produce harmful toxins (cyanotoxins), which are dangerous to the kidneys, liver, and other organ systems.')
     st.write('They frequently arise from excess nutrients, especially phosphorus (exceeding 20µg/L) from fertilizer runoff, lawn care, and wastewater. They work in combination with warm, calm, sunlit water—most common in late summer or early fall, though blooms can shift with wind and waves')
     st.write('⚠️ WARNING: Boiling water affected by cyanobacterial (blue-green algae) blooms does not make it safe to drink or cook with, and can actually make things worse. Heat kills bacteria and germs, but breaking open cyanobacteria cells can spill stored toxins into the water that are resistant to heat.')
     st.image("https://www.lgsonic.com/wp-content/uploads/cyanobacterial-blooms.jpg", caption = "Cyanobacterial bloom. Source: LG Sonic (https://www.lgsonic.com/cyanobacterial-blooms/)", width = "stretch")
-
+  
 st.header('Raw Phosphorus Data and Charts')  
 with st.expander('Sudbury Lakes Data'):
   st.write('**Raw Phosphorus Levels**')
