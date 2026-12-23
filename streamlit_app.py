@@ -20,7 +20,7 @@ with st.expander('Sudbury Lakes Phosphorus Levels'):
 with st.sidebar:
   with st.container(border = True):
     st.header('🌡️ Group 1: Watershed and Heat Conditions')
-    selected_lake = st.selectbox('Your Nearest Sudbury Lake', ('RAMSEY', 'KELLY', 'WANAPITEI', 'LONG'))
+    selected_lake = st.selectbox('Nearest Sudbury Lake', ('RAMSEY', 'KELLY', 'WANAPITEI', 'LONG'))
     lake_phosphorus = sudbury_df[sudbury_df['Lake Name'].str.upper().str.contains(selected_lake, na=False)]
     numeric_col = pd.to_numeric(lake_phosphorus['Total Phosphorus 1 (ug/L)'], errors = 'coerce')
     avg_phos = numeric_col.mean()
