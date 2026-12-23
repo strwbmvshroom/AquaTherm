@@ -5,6 +5,11 @@ st.title('🌊 AquaTherm Sudbury')
 
 st.info('Integrated One-Health Decision Support for Greater Sudbury Watersheds & Vulnerable Residents')
 st.header('Raw Phosphorus Data and Charts')
+
+with st.container(border = True):
+  st.header('What are Cyanobacterial Blooms?')
+  st.write('Cyanobacterial blooms are a rapid overgrowth of photosynthetic bacteria in water that can produce harmful toxins (cyanotoxins)')
+  
 with st.expander('Sudbury Lakes Data'):
   st.write('**Raw Phosphorus Levels**')
   df = pd.read_csv('https://raw.githubusercontent.com/strwbmvshroom/AquaTherm/refs/heads/master/LPP_Total_Phosphorus_2025.csv', encoding = 'latin1')
