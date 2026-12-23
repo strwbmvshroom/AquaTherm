@@ -8,6 +8,7 @@ st.info('Integrated One-Health Decision Support for Greater Sudbury Watersheds &
 st.header('What are Cyanobacterial Blooms?')
 with st.container(border = True):
   st.write('Cyanobacterial blooms are a rapid overgrowth of photosynthetic bacteria in water that can produce harmful toxins (cyanotoxins), which are considered toxic to the kidneys and liver.')
+  st.write('They frequently arise from excess nutrients, especially phosphorus from fertilizer runoff, lawn care, and wastewater. They work in combination with Warm, calm, sunlit water—most common in late summer or early fall, though blooms can shift with wind and waves')
   st.image("https://www.lgsonic.com/wp-content/uploads/cyanobacterial-blooms.jpg", caption = "Cyanobacterial bloom. Source: LG Sonic (https://www.lgsonic.com/cyanobacterial-blooms/)", width = "stretch")
 
 st.header('Raw Phosphorus Data and Charts')  
@@ -47,7 +48,7 @@ with st.sidebar:
       st.multiselect('Active Medications (Select all that apply)', ('Diuretics', 'Beta-Blockers', 'SSRIs', 'Anticholinergics'))
 
 st.header(selected_lake + ' Phosphorus levels')
-st.info('Change the selected lake to view the Phosphorus Level trends overtime.')
+st.info('Change the selected lake on the side bar to view the Phosphorus Level trends overtime.')
 lake_phosphorus['Total Phosphorus 1 (ug/L)'] = numeric_col    
 lake_phosphorus['Date'] = pd.to_datetime(lake_phosphorus['Date'])    
 st.line_chart(data = lake_phosphorus, x = 'Date', y = 'Total Phosphorus 1 (ug/L)', color = 'Lake Name', use_container_width = True)   
