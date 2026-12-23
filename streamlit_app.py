@@ -11,8 +11,10 @@ with st.expander('Sudbury Lakes Data'):
   df = pd.read_csv('https://raw.githubusercontent.com/strwbmvshroom/AquaTherm/refs/heads/master/LPP_Total_Phosphorus_2025.csv', encoding = 'latin1')
   lakes_township = ['SUDBURY', 'BRODER', 'MCKIM', 'WATERS', 'MACLENNAN', 'EDEN']
   sudbury_df = df[df['Township'].str.upper().str.contains('|'.join(lakes_township), na=False)]
-  st.write(f"Showing {len(sudbury_df)} Greater Sudbury lake records:")
-  st.dataframe(sudbury_df.astype(str))
+  main_lakes = ['RAMSEY', 'KELLY', 'WANAPITEI', 'LONG']
+  mainLakes_df = sudbury_df[sudbury_df['Lake Name'].str.upper().str.contains('|'.join(main_lakes), na=False)]
+  st.write(f"Showing {len(mainLakes_df)} Greater Sudbury lake records:")
+  st.dataframe(mainLakes_df.astype(str))
 
 with st.expander('Sudbury Lakes Phosphorus Levels'):
   st.line_chart(data = df, x = 'Date', y = 'Total Phosphorus 2 (ug/L)', color = 'Lake Name', width = 'stretch', use_container_width = True) 
