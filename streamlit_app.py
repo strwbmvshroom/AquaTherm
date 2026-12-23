@@ -18,25 +18,25 @@ with st.expander('Sudbury Lakes Phosphorus Levels'):
   st.line_chart(data = df, x = 'Date', y = 'Total Phosphorus 2 (ug/L)', color = 'Lake Name', width = 'stretch', use_container_width = True) 
 
 with st.sidebar:
-  st.header('🌡️ Group 1: Watershed and Heat Conditions')
-  selected_lake = st.selectbox('Your Nearest Sudbury Lake', ('RAMSEY', 'KELLY', 'WANAPITEI', 'LONG'))
-  lake_phosphorus = sudbury_df[sudbury_df['Lake Name'].str.upper().str.contains(selected_lake, na=False)]
-  numeric_col = pd.to_numeric(lake_phosphorus['Total Phosphorus 1 (ug/L)'], errors = 'coerce')
-  avg_phos = numeric_col.mean()
+  with st.container(border = True):
+    st.header('🌡️ Group 1: Watershed and Heat Conditions')
+    selected_lake = st.selectbox('Your Nearest Sudbury Lake', ('RAMSEY', 'KELLY', 'WANAPITEI', 'LONG'))
+    lake_phosphorus = sudbury_df[sudbury_df['Lake Name'].str.upper().str.contains(selected_lake, na=False)]
+    numeric_col = pd.to_numeric(lake_phosphorus['Total Phosphorus 1 (ug/L)'], errors = 'coerce')
+    avg_phos = numeric_col.mean()
+    
+    if pd.isna(avg_phos):
+        st.write('No reading recorded')
+    else:
+        st.write(round(avg_phos, 1))
+    surface_water_temp = st.slider('Surface Water Temperature (°C)', 14.0, 30.0)
+    humidity = st.slider('Air Humidex/Heatwave Humidex (°C)', 18.0, 42.0)
+    st.slider('7-Day Rainfall Runoff (mm)', 0.0, 65.0)
   
-  if pd.isna(avg_phos):
-    st.write('No reading recorded')
-  else:
-    st.write(round(avg_phos, 1))
-  
-  surface_water_temp = st.slider('Surface Water Temperature (°C)', 14.0, 30.0)
-  humidity = st.slider('Air Humidex/Heatwave Humidex (°C)', 18.0, 42.0)
-  st.slider('7-Day Rainfall Runoff (mm)', 0.0, 65.0)
-  
-
-  st.header('🏥 Group 2: Resident/Clinical Patient Profile')
-  st.sidebar.slider('Age', 1, 105)
-  st.slider('Neighborhood Tree Canopy Coverage (%)', 5, 60)
+   with st.container(border = True):
+    st.header('🏥 Group 2: Resident/Clinical Patient Profile')
+    st.sidebar.slider('Age', 1, 105)
+    st.slider('Neighborhood Tree Canopy Coverage (%)', 5, 60)
                
   
                 
