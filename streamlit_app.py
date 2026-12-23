@@ -7,7 +7,7 @@ st.info('Integrated One-Health Decision Support for Greater Sudbury Watersheds &
 
 st.header('What are Cyanobacterial Blooms?')
 with st.container(border = True):
-  st.write('Cyanobacterial blooms are a rapid overgrowth of photosynthetic bacteria in water that can produce harmful toxins (cyanotoxins)')
+  st.write('Cyanobacterial blooms are a rapid overgrowth of photosynthetic bacteria in water that can produce harmful toxins (cyanotoxins), which are considered toxic to the kidneys and liver.')
 
 st.header('Raw Phosphorus Data and Charts')  
 with st.expander('Sudbury Lakes Data'):
