@@ -6,7 +6,7 @@ st.title('🌊 AquaTherm Sudbury')
 st.info('Integrated One-Health Decision Support for Greater Sudbury Watersheds & Vulnerable Residents')
 
 st.header('Our Mission 🎯')
-with st.expander('AquaTherm's Mission'):
+with st.expander("AquaTherm's Core Mission"):
   with st.container(border = True):
     st.write('**The Core Purpose:** Bridging environmental watershed monitoring with clinical pharmacology to protect Greater Sudbury residents from overlapping summer heatwaves and toxic cyanobacteria blooms.')
     st.write('Equipping **Public Health Sudbury & Districts** planners and **community care teams** (pharmacists, nurses, and caregivers) with real-time algae risk forecasts, safe filtration guidance, and medication-aware hydration protocols.')
