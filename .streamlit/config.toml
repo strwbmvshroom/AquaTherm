@@ -1,6 +1,18 @@
 [theme]
-primaryColor="#F63366"
-backgroundColor="#FFFFFF"
-secondaryBackgroundColor="#F0F2F6"
-textColor="#262730"
-font="sans serif"
+primaryColor = "#bb5a38"           # Warm terracotta accent color
+backgroundColor = "#f4f3ed"        # Soft cream background
+secondaryBackgroundColor = "#ecebe3"  # Subtle contrast for cards/sections
+textColor = "#3d3a2a"             # Warm dark charcoal/brown text
+linkColor = "#3d3a2a"
+borderColor = "#d3d2ca"           # Gentle borders
+showWidgetBorder = true
+baseRadius = "0.6rem"             # Subtle rounded corners
+font = "sans serif"
+headingFont = "sans serif"
+codeFont = "monospace"
+codeBackgroundColor = "#ecebe4"
+showSidebarBorder = true
+
+[theme.sidebar]
+backgroundColor = "#e8e7dd"        # Slightly darker warm sand sidebar
+secondaryBackgroundColor = "#ecebe3"
