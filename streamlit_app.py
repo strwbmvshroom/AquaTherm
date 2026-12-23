@@ -24,7 +24,7 @@ with st.sidebar:
   numeric_col = pd.to_numeric(lake_phosphorus['Total Phosphorus 1 (ug/L)'], errors = 'coerce')
   avg_phos = numeric_col.mean()
   
-  if pd.isna(avg_phos)
+  if pd.isna(avg_phos):
     st.write('No reading recorded')
   else:
     st.write(round(avg_phos, 1))
