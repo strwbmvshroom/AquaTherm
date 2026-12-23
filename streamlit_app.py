@@ -12,7 +12,7 @@ with st.expander("AquaTherm's Core Mission"):
     st.write('Equipping **Public Health Sudbury & Districts** planners and **community care teams** (pharmacists, nurses, and caregivers) with real-time algae risk forecasts, safe filtration guidance, and medication-aware hydration protocols.')
 
 st.header('What are Cyanobacterial Blooms? 🦠')
-with st.expander("Information on Cyanobacterial Blooms")
+with st.expander("Information on Cyanobacterial Blooms"):
   with st.container(border = True):
     st.write('Cyanobacterial blooms are a rapid overgrowth of photosynthetic bacteria in water that can produce harmful toxins (cyanotoxins), which are dangerous to the kidneys, liver, and other organ systems.')
     st.write('They frequently arise from excess nutrients, especially phosphorus (exceeding 20µg/L) from fertilizer runoff, lawn care, and wastewater. They work in combination with warm, calm, sunlit water—most common in late summer or early fall, though blooms can shift with wind and waves')
