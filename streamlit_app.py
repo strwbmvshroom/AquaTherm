@@ -34,7 +34,9 @@ with st.sidebar:
     surface_water_temp = st.slider('Surface Water Temperature (°C)', 14.0, 30.0)
     humidity = st.slider('Air Humidex/Heatwave Humidex (°C)', 18.0, 42.0)
     st.slider('7-Day Rainfall Runoff (mm)', 0.0, 65.0)
-  
+    
+st.line_chart(data = lake_phosphorus, x = 'Date', y = numeric_col, color = 'Lake Name', width = 'stretch', use_container_width = True) 
+
   with st.container(border = True):
    st.header('🏥 Group 2: Resident/Clinical Patient Profile')
    st.slider('Age', 1, 105)
