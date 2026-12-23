@@ -23,12 +23,12 @@ with st.sidebar:
   lake_phosphorus = sudbury_df[sudbury_df['Lake Name'].str.upper().str.contains(selected_lake, na=False)]
   numeric_col = pd.to_numeric(lake_phosphorus['Total Phosphorus 1 (ug/L)'], errors = 'coerce')
   avg_phos = numeric_col.mean()
-  
   if pd.isna(avg_phos):
     st.write('No reading recorded')
   else:
     st.write(round(avg_phos, 1))
-
+  
+  st.slider('7-Day Rainfall Runoff (mm)', 0.0, 65.0)
   surface_water_temp = st.slider('Surface Water Temperature (°C)', 14.0, 30.0)
   humidity = st.slider('Air Humidex/Heatwave Humidex (°C)', 18.0, 42.0)
 
