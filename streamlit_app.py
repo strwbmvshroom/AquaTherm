@@ -41,8 +41,8 @@ with st.sidebar:
       st.slider('Neighborhood Tree Canopy Coverage (%)', 5, 60)
       st.multiselect('Active Medications (Select all that apply)', ('Diuretics', 'Beta-Blockers', 'SSRIs', 'Anticholinergics'))
 
-
-st.write('Change the selected lake to view the Phosphorus Level trends from 2005.')
+st.header(selected_lake + ' Phosphorus levels')
+st.write('Change the selected lake to view the Phosphorus Level trends overtime.')
 lake_phosphorus['Total Phosphorus 1 (ug/L)'] = numeric_col    
 lake_phosphorus['Date'] = pd.to_datetime(lake_phosphorus['Date'])    
 st.line_chart(data = lake_phosphorus, x = 'Date', y = 'Total Phosphorus 1 (ug/L)', color = 'Lake Name', use_container_width = True)   
