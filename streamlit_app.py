@@ -19,7 +19,12 @@ with st.expander('Sudbury Lakes Phosphorus Levels'):
 
 with st.sidebar:
   st.header('Group 1: Watershed and Heat Conditions')
-  lake = st.selectbox('Your Nearest Sudbury Lake', ('Ramsey Lake', 'Kelly Lake', 'Wannapitae Lake', 'Long Lake'))
+  selected_lake = st.selectbox('Your Nearest Sudbury Lake', ('RAMSEY', 'KELLY', 'WANAPITEI', 'LONG'))
+  lake_phosphorus = sudbury_df[sudbury_df['Lake Name'].str.upper().str.contains(selected_lake, na=False)]
+  numeric_col = pd.to_numeric(lake_phosphorus['Total Phosphorus 1 (ug/L)'], errors = 'coerce')
+  avg_phos = numeric_col.mean()
+  st.write(round(avg_phos, 1))
+
   surface_water_temp = st.slider('Surface Water Temperature (°C)', 14.0, 30.0)
   humidity = st.slider('Air Humidex/Heatwave Humidex (°C)', 18.0, 42.0)
 
