@@ -34,7 +34,7 @@ with st.sidebar:
   
   with st.container(border = True):
    st.header('🏥 Group 2: Resident/Clinical Patient Profile')
-   st.sidebar.slider('Age', 1, 105)
+   st.slider('Age', 1, 105)
    st.slider('Neighborhood Tree Canopy Coverage (%)', 5, 60)
 
                
