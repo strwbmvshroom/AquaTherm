@@ -11,7 +11,7 @@ with st.expander('Sudbury Lakes Data'):
   df = pd.read_csv('https://raw.githubusercontent.com/strwbmvshroom/AquaTherm/refs/heads/master/LPP_Total_Phosphorus_2025.csv', encoding = 'latin1')
   lakes_township = ['SUDBURY', 'BRODER', 'MCKIM', 'WATERS', 'MACLENNAN', 'EDEN']
   sudbury_df = df[df['Township'].str.upper().str.contains('|'.join(lakes_township), na=False)]
-  main_lakes = ['RAMSEY', 'KELLY', 'WANAPITEI', 'LONG']
+  main_lakes = ['RAMSEY', 'KELLY', 'NEPAHWIN', 'LONG']
   mainLakes_df = sudbury_df[sudbury_df['Lake Name'].str.upper().str.contains('|'.join(main_lakes), na=False)]
   st.write(f"Showing {len(mainLakes_df)} Greater Sudbury lake records:")
   st.dataframe(mainLakes_df.astype(str))
@@ -22,7 +22,7 @@ with st.expander('Sudbury Lakes Phosphorus Levels'):
 with st.sidebar:
   with st.container(border = True):
     st.header('🌡️ Group 1: Watershed and Heat Conditions')
-    selected_lake = st.selectbox('Nearest Sudbury Lake', ('RAMSEY', 'KELLY', 'WANAPITEI', 'LONG'))
+    selected_lake = st.selectbox('Nearest Sudbury Lake', ('RAMSEY', 'KELLY', 'NEPAHWIN', 'LONG'))
     lake_phosphorus = sudbury_df[sudbury_df['Lake Name'].str.upper().str.contains(selected_lake, na=False)]
     numeric_col = pd.to_numeric(lake_phosphorus['Total Phosphorus 1 (ug/L)'], errors = 'coerce')
     avg_phos = numeric_col.mean()
