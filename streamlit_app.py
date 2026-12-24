@@ -21,8 +21,9 @@ with st.container(border = True):
     st.image("https://www.lgsonic.com/wp-content/uploads/cyanobacterial-blooms.jpg", caption = "Cyanobacterial bloom. Source: LG Sonic (https://www.lgsonic.com/cyanobacterial-blooms/)", width = "stretch")
 
 st.header('Why are Seniors Disproportionately More Vulnerable? 👵🏻')
-with st.container
-  st.write('**The Core Purpose:** Bridging environmental watershed monitoring with clinical pharmacology to protect Greater Sudbury residents from overlapping summer heatwaves and toxic cyanobacteria blooms.')
+with st.container(border = True):
+  st.write("**Blunted Thermoregulation:** Aging reduces sweat-gland output and skin blood flow, while common medications (anticholinergics and beta-blockers) further block the body's ability to cool down.")
+
 st.header('Raw Phosphorus Data and Charts')  
 with st.expander('Sudbury Lakes Data'):
   st.write('**Raw Phosphorus Levels**')
