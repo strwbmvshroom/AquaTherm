@@ -20,10 +20,11 @@ with st.container(border = True):
     st.write('⚠️ WARNING: Boiling water affected by cyanobacterial (blue-green algae) blooms **DOES NOT** make it safe to drink or cook with, and can actually make things worse. Heat kills bacteria and germs, but breaking open cyanobacteria cells can spill stored toxins into the water that are resistant to heat.')
     st.image("https://www.lgsonic.com/wp-content/uploads/cyanobacterial-blooms.jpg", caption = "Cyanobacterial bloom. Source: LG Sonic (https://www.lgsonic.com/cyanobacterial-blooms/)", width = "stretch")
 
-st.header('Why are Seniors Disproportionately More Vulnerable? 👵🏻')
+st.header('Why are Seniors More Vulnerable? 👵🏻')
 with st.container(border = True):
   st.write("**Blunted Thermoregulation:** Aging reduces sweat-gland output and skin blood flow, while common medications (anticholinergics and beta-blockers) further block the body's ability to cool down.")
-
+  st.write("**Hydration & Electrolyte Trap:** Diuretics and SSRIs raise the risk of dangerous dilutional hyponatremia (low blood sodium) if a senior drinks large amounts of plain water during a heatwave without electrolytes.")
+  
 st.header('Raw Phosphorus Data and Charts')  
 with st.expander('Sudbury Lakes Data'):
   st.write('**Raw Phosphorus Levels**')
