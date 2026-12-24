@@ -88,6 +88,7 @@ prediction = clf.predict_proba([[avg_phos, surface_water_temp, rainfall]])
 bloom_prediction = round(prediction[0][1] * 100, 1)
 
 st.header('🤖 Predictions and Forecasts')
+st.info('Based on user inputs, here are the calculated risks for cyanobacterial bloom formation, senior patient vulnerability, and degree of risk.')
 col1, col2, col3 = st.columns(3)
 with col1:
   with st.container(border = True):
@@ -101,6 +102,9 @@ with col2:
 with col3:
   with st.container(border = True):
     st.write('Degree of Risk')
+    if bloom_prediction > 75.0
+      st.header("red:[HIGH RISK]")
+    elif bloom_prediction
 
   
   
