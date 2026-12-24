@@ -1,6 +1,7 @@
 import streamlit as st
 import pandas as pd
 from sklearn.ensemble import RandomForestClassifier
+from sklearn.ensemble import LogisticRegression
 import random
 
 st.title('🌊 AquaTherm Sudbury')
@@ -91,16 +92,16 @@ st.header('🤖 Predictions and Forecasts')
 st.info('Based on user inputs, here are the calculated risks for cyanobacterial bloom formation, senior patient vulnerability, and degree of risk.')
 col1, col2, col3 = st.columns(3)
 with col1:
-  with st.container(border = True):
+  with st.container(border = True, height = 160):
     st.write('AquaTherm Bloom Forecast')
     st.header(f"{bloom_prediction}%")
 
 with col2:
-  with st.container(border = True):
+  with st.container(border = True, height = 160):
     st.write('Clinical Patient Risk')
 
 with col3:
-  with st.container(border = True):
+  with st.container(border = True, height = 160):
     st.write('Degree of Risk')
     
     if bloom_prediction > 75.0 and bloom_prediction <= 100.0:
