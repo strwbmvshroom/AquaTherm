@@ -19,6 +19,7 @@ with st.container(border = True):
     st.write('They frequently arise from excess nutrients, especially phosphorus (exceeding 20µg/L) in **fertilizer runoff, lawn care, and wastewater**. They work in combination with warm, calm, sunlit water, and are most common in late summer or early fall, though blooms can shift with wind and waves')
     st.write('⚠️ WARNING: Boiling water affected by cyanobacterial (blue-green algae) blooms **DOES NOT** make it safe to drink or cook with, and can actually make things worse. Heat kills bacteria and germs, but breaking open cyanobacteria cells can spill stored toxins into the water that are resistant to heat.')
     st.image("https://www.lgsonic.com/wp-content/uploads/cyanobacterial-blooms.jpg", caption = "Cyanobacterial bloom. Source: LG Sonic (https://www.lgsonic.com/cyanobacterial-blooms/)", width = "stretch")
+
 st.header('Why are Seniors Disproportionately More Vulnerable? 👵🏻')
 with st.container
   st.write('**Blunted Thermoregulation:** Aging reduces sweat-gland output and skin blood flow, while common medications (anticholinergics and beta-blockers) further block the body's ability to cool down.')
