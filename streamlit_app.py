@@ -87,9 +87,11 @@ clf.fit(X_train, Y_train)
 prediction = clf.predict_proba([[avg_phos, surface_water_temp, rainfall]])
 bloom_prediction = round(prediction[0][1] * 100, 1)
 
-st.header('AquaTherm Bloom Forecast')
-with st.container(border = True):
-  st.header(bloom_prediction)
+col1, col2, col3 = st.columns(3)
+with col1:
+  st.header('AquaTherm Bloom Forecast')
+  with st.container(border = True):
+    st.header(bloom_prediction + '%')
   
 
   
