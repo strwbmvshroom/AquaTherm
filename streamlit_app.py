@@ -1,5 +1,6 @@
 import streamlit as st
 import pandas as pd
+from sklearn.esemble import RandomForestClassifier
 
 st.title('🌊 AquaTherm Sudbury')
 
@@ -44,14 +45,15 @@ with st.sidebar:
         st.write('No reading recorded')
     else:
         st.write(round(avg_phos, 1), 'µg/L')
+      
     surface_water_temp = st.slider('Surface Water Temperature (°C)', 14.0, 30.0)
-    humidity = st.slider('Air Humidex/Heatwave Humidex (°C)', 18.0, 42.0)
-    st.slider('7-Day Rainfall Runoff (mm)', 0.0, 65.0)
+    rainfall = st.slider('7-Day Rainfall Runoff (mm)', 0.0, 65.0)
     
     with st.container(border = True):
       st.header('🏥 Group 2: Resident/Clinical Patient Profile')
       st.slider('Age', 1, 105)
       st.slider('Neighborhood Tree Canopy Coverage (%)', 5, 60)
+      humidity = st.slider('Air Humidex/Heatwave Humidex (°C)', 18.0, 42.0)
       st.multiselect('Active Medications (Select all that apply)', ('Diuretics', 'Beta-Blockers', 'SSRIs', 'Anticholinergics'))
 
 st.header(selected_lake + ' Phosphorus levels')
@@ -60,8 +62,34 @@ lake_phosphorus['Total Phosphorus 1 (ug/L)'] = numeric_col
 lake_phosphorus['Date'] = pd.to_datetime(lake_phosphorus['Date'])    
 st.line_chart(data = lake_phosphorus, x = 'Date', y = 'Total Phosphorus 1 (ug/L)', color = 'Lake Name', use_container_width = True)   
 
+clf = RandomForestClassifier()
+X_train = []
+Y_train = []
 
-                
+for i in range(200):
+  sim_avg_phos = random.uniform(0, 100)
+  sim_surface_water_temp = random.uniform(14.0, 30.0)
+  sim_rainfall = random.uniform(0.0, 65.0)
+
+  X_train.append([sim_avg_phos, sim_surface_water_temp, sim_rainfall])
+    
+  if sim_avg_phos >= 20 and sim_surface_water_temp >= 21 and sim_rainfall >= 25:
+    Y_train.append(1)
+  elif sim_avg_phos >=20 and sim_surface_water_temp >= 21:
+    Y_train.append(1)
+  elif sim_avg_phos >=15 and sim_rainfall >= 25 and sim_surface_water_temp >= 21:
+    Y_train.append(1)
+  else:
+    Y_train.append(0)
+
+clf.fit(X_train, Y_train)
+prediction = clf.predict_proba([[avg_phos, surface_water_temp, rainfall]])
+bloom_prediction = round(prediction[0][1] * 100, 1)
+
+st.header('AquaTherm Bloom Forecast')
+with st.container(border = True):
+  st.header(bloom_prediction)
+  
 
   
   
