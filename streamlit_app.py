@@ -91,13 +91,15 @@ col1, col2, col3 = st.columns(3)
 with col1:
   with st.container(border = True):
     st.write('AquaTherm Bloom Forecast')
-    st.header(bloom_prediction + '%')
+    st.header(f"{bloom_prediction}%")
 
 with col2:
-  st.write('Clinical Patient Risk')
+  with st.container(border = True)
+    st.write('Clinical Patient Risk')
 
 with col3:
-  st.write('Degree of Risk')
+  with st.container(border = True)
+    st.write('Degree of Risk')
 
   
   
