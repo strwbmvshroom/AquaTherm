@@ -22,7 +22,7 @@ with st.container(border = True):
 
 st.header('Why are Seniors Disproportionately More Vulnerable? 👵🏻')
 with st.container
-  st.write('**Blunted Thermoregulation:** Aging reduces sweat-gland output and skin blood flow, while common medications (anticholinergics and beta-blockers) further block the body's ability to cool down.')
+  st.write('**Blunted Thermoregulation:** Aging reduces sweat-gland output and skin blood flow, while common medications (anticholinergics and beta-blockers) further block the body's ability to cool down')
 
 st.header('Raw Phosphorus Data and Charts')  
 with st.expander('Sudbury Lakes Data'):
