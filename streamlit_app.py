@@ -1,6 +1,6 @@
 import streamlit as st
 import pandas as pd
-from sklearn.esemble import RandomForestClassifier
+from sklearn.ensemble import RandomForestClassifier
 
 st.title('🌊 AquaTherm Sudbury')
 
