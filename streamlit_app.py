@@ -92,7 +92,12 @@ with col1:
   with st.container(border = True):
     st.write('AquaTherm Bloom Forecast')
     st.header(bloom_prediction + '%')
-  
+
+with col2:
+  st.write('Clinical Patient Risk')
+
+with col3:
+  st.write('Degree of Risk')
 
   
   
