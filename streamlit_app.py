@@ -63,9 +63,10 @@ lake_phosphorus['Total Phosphorus 1 (ug/L)'] = numeric_col
 lake_phosphorus['Date'] = pd.to_datetime(lake_phosphorus['Date'])    
 st.line_chart(data = lake_phosphorus, x = 'Date', y = 'Total Phosphorus 1 (ug/L)', color = 'Lake Name', use_container_width = True)   
 
-clf = RandomForestClassifier()
+clf = RandomForestClassifier(random.seed(42))
 X_train = []
 Y_train = []
+random.seed(42)
 
 for i in range(200):
   sim_avg_phos = random.uniform(0, 100)
