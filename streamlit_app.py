@@ -104,10 +104,10 @@ with col3:
     st.write('Degree of Risk')
     
     if bloom_prediction > 75.0 and bloom_prediction < 100.0:
-      st.header(":blue[This is a blue header]")
+      st.header(":blue[HIGH RISK]")
     elif bloom_prediction < 75.0 and bloom_prediction > 50.0:
-      st.header("yellow[MODERATE RISK]")
+      st.header(":yellow[MODERATE RISK]")
     else:
-      st.header("green[LOW RISK]")
+      st.header(":green[LOW RISK]")
   
   
