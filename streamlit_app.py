@@ -1,7 +1,6 @@
 import streamlit as st
 import pandas as pd
 from sklearn.ensemble import RandomForestClassifier
-from sklearn.ensemble import LogisticRegression
 import random
 
 st.title('🌊 AquaTherm Sudbury')
