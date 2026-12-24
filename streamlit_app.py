@@ -52,8 +52,8 @@ with st.sidebar:
     
     with st.container(border = True):
       st.header('🏥 Group 2: Resident/Clinical Patient Profile')
-      st.slider('Age', 1, 105)
-      st.slider('Neighborhood Tree Canopy Coverage (%)', 5, 60)
+      age = st.slider('Age', 1, 105)
+      canopy_coverage = st.slider('Neighborhood Tree Canopy Coverage (%)', 5, 60)
       humidity = st.slider('Air Humidex/Heatwave Humidex (°C)', 18.0, 42.0)
       st.multiselect('Active Medications (Select all that apply)', ('Diuretics', 'Beta-Blockers', 'SSRIs', 'Anticholinergics'))
 
