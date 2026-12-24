@@ -94,11 +94,11 @@ with col1:
     st.header(f"{bloom_prediction}%")
 
 with col2:
-  with st.container(border = True)
+  with st.container(border = True):
     st.write('Clinical Patient Risk')
 
 with col3:
-  with st.container(border = True)
+  with st.container(border = True):
     st.write('Degree of Risk')
 
   
