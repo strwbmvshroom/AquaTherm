@@ -138,7 +138,6 @@ if clinical_risk > 100:
 with col2:
   with st.container(border = True, height = 160):
     st.write('Clinical Patient Risk Percentage')
-    st.write(' ')
     st.header(f"{clinical_risk} %")
 
 with col3:
