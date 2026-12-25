@@ -61,7 +61,7 @@ with st.sidebar:
       age = st.slider('Age', 1, 105)
       canopy_coverage = st.slider('Neighborhood Tree Canopy Coverage (%)', 5, 60)
       humidity = st.slider('Air Humidex/Heatwave Humidex (°C)', 18.0, 42.0)
-      st.multiselect('Active Medications (Select all that apply)', ('Diuretics', 'Beta-Blockers', 'SSRIs', 'Anticholinergics'))
+      medications = st.multiselect('Active Medications (Select all that apply)', ('Diuretics', 'Beta-Blockers', 'SSRIs', 'Anticholinergics'))
 
 st.header(selected_lake + ' Phosphorus levels')
 st.info('Change the selected lake on the side bar to view the Phosphorus Level trends overtime.')
@@ -102,9 +102,36 @@ with col1:
     st.write('AquaTherm Bloom Forecast')
     st.header(f"{bloom_prediction}%")
 
+clinical_risk = None
+if age >= 75 or  age <= 5 and age <= 105:
+  clinical_risk = clinical_risk + 20
+elif age >= 65 or age <=74:
+  clinical_risk = clinical_risk + 14
+elif age >= 50 or age <= 64:
+  clinical_risk = clinical_risk + 6
+else:
+  clinical_risk = clinical_risk + 0
+
+if canopy_coverage < 15:
+  clinical_risk = clinical_risk + 15
+elif canopy_coverage >= 15 or canopy_coverage < 29:
+  clinincal_risk = clinical_risk + 8
+elif canopy_coverage >= 30 and canopy_coverage <= 60:
+  clinical_risk = clinical_risk + 0
+
+if humidity >= 40:
+  clinical_risk = clinical_risk + 35
+elif humidity >= 35 or humidity <=39:
+  clinical_risk = clinical_risk + 25
+elif humidity >= 30 or humidity <=34:
+  clinical_risk = clinical_risk + 12
+else:
+  clinical_risk = clinical_risk + 0
+
 with col2:
   with st.container(border = True, height = 160):
     st.write('Clinical Patient Risk')
+    st.header(clinical_risk)
 
 with col3:
   with st.container(border = True, height = 160):
@@ -116,5 +143,6 @@ with col3:
       st.header(":yellow[MODERATE RISK]")
     else:
       st.header(":green[LOW RISK]")
-  
+
+st.write('This application will further be engineered for improved machine learning accuracy, custom features, and other crucial calculations including economic costs.')
   
