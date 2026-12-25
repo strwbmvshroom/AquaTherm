@@ -102,28 +102,28 @@ with col1:
     st.write('AquaTherm Bloom Forecast')
     st.header(f"{bloom_prediction}%")
 
-clinical_risk = None
-if age >= 75 or  age <= 5 and age <= 105:
+clinical_risk = 0
+if age >= 75 and  age <= 5 and age <= 105:
   clinical_risk = clinical_risk + 20
-elif age >= 65 or age <=74:
+elif age >= 65 and age <=74:
   clinical_risk = clinical_risk + 14
-elif age >= 50 or age <= 64:
+elif age >= 50 and age <= 64:
   clinical_risk = clinical_risk + 6
 else:
   clinical_risk = clinical_risk + 0
 
 if canopy_coverage < 15:
   clinical_risk = clinical_risk + 15
-elif canopy_coverage >= 15 or canopy_coverage < 29:
-  clinincal_risk = clinical_risk + 8
+elif canopy_coverage >= 15 and canopy_coverage < 29:
+  clinical_risk = clinical_risk + 8
 elif canopy_coverage >= 30 and canopy_coverage <= 60:
   clinical_risk = clinical_risk + 0
 
 if humidity >= 40:
   clinical_risk = clinical_risk + 35
-elif humidity >= 35 or humidity <=39:
+elif humidity >= 35 and humidity <=39:
   clinical_risk = clinical_risk + 25
-elif humidity >= 30 or humidity <=34:
+elif humidity >= 30 and humidity <=34:
   clinical_risk = clinical_risk + 12
 else:
   clinical_risk = clinical_risk + 0
