@@ -24,7 +24,8 @@ st.header('Why are Seniors More Vulnerable? 👵🏻')
 with st.container(border = True):
   st.write("**Blunted Thermoregulation:** Aging reduces sweat-gland output and skin blood flow, while common medications (anticholinergics and beta-blockers) further block the body's ability to cool down.")
   st.write("**Hydration & Electrolyte Trap:** Diuretics and SSRIs raise the risk of dangerous dilutional hyponatremia (low blood sodium) if a senior drinks large amounts of plain water during a heatwave without electrolytes.")
-  
+  st.write("**Compounded Water-Advisory Risk:** If a cyanobacteria bloom coincides with a heatwave, seniors relying on lake-fed private intakes or well/shoreline systems cannot safely boil contaminated water—and rapid dehydration accelerates microcystin liver and kidney toxicity.")
+
 st.header('Raw Phosphorus Data and Charts')  
 with st.expander('Sudbury Lakes Data'):
   st.write('**Raw Phosphorus Levels**')
