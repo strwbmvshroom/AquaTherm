@@ -139,7 +139,7 @@ with col2:
   with st.container(border = True, height = 160):
     st.write('Clinical Patient Risk')
     st.write(' ')
-    st.header(clinical_risk)
+    st.header(f"{clinical_risk} %")
 
 with col3:
   with st.container(border = True, height = 160):
