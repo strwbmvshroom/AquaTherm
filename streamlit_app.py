@@ -145,7 +145,6 @@ with col3:
     st.write('Degree of Risk')
     
     if bloom_prediction >= 60.0 and bloom_prediction <= 100.0 and clinical_risk >= 60 and clinical_risk <= 100:
-      st.write(' ')
       st.header(":red[CRITICAL RISK]")
     elif bloom_prediction >= 60.0 and bloom_prediction <= 100.0 or clinical_risk >= 60 and clinical_risk <= 100:
       st.write(' ')
