@@ -13,20 +13,20 @@ with st.container(border = True):
   st.write('Equipping **Public Health Sudbury & Districts** planners and **community care teams** (pharmacists, nurses, and caregivers) with real-time algae risk forecasts, safe filtration guidance, and medication-aware hydration protocols.')
   st.image("https://www.vmcdn.ca/f/files/sudbury/images/LocalImages/210920_lg_public-health-opioids-photosized.jpg;w=960", width = "stretch")
 
-st.header('What are Cyanobacterial Blooms? 🦠')
+st.header('🦠 What are Cyanobacterial Blooms?')
 with st.container(border = True):
     st.write('Cyanobacterial blooms are a **rapid overgrowth** of photosynthetic bacteria in water that **can produce harmful toxins** (cyanotoxins), which are dangerous to the kidneys, liver, and other organ systems.')
     st.write('They frequently arise from excess nutrients, especially phosphorus (exceeding 20µg/L) in **fertilizer runoff, lawn care, and wastewater**. They work in combination with warm, calm, sunlit water, and are most common in late summer or early fall, though blooms can shift with wind and waves')
     st.write('⚠️ WARNING: Boiling water affected by cyanobacterial (blue-green algae) blooms **DOES NOT** make it safe to drink or cook with, and can actually make things worse. Heat kills bacteria and germs, but breaking open cyanobacteria cells can spill stored toxins into the water that are resistant to heat.')
     st.image("https://www.lgsonic.com/wp-content/uploads/cyanobacterial-blooms.jpg", caption = "Cyanobacterial bloom. Source: LG Sonic (https://www.lgsonic.com/cyanobacterial-blooms/)", width = "stretch")
 
-st.header('Why are Seniors More Vulnerable? 👵🏻')
+st.header('👵🏻 Why are Seniors More Vulnerable?')
 with st.container(border = True):
   st.write("**Blunted Thermoregulation:** Aging reduces sweat-gland output and skin blood flow, while common medications (anticholinergics and beta-blockers) further block the body's ability to cool down.")
   st.write("**Hydration & Electrolyte Trap:** Diuretics and SSRIs raise the risk of dangerous dilutional hyponatremia (low blood sodium) if a senior drinks large amounts of plain water during a heatwave without electrolytes.")
   st.write("**Compounded Water-Advisory Risk:** If a cyanobacteria bloom coincides with a heatwave, seniors relying on lake-fed private intakes or well/shoreline systems cannot safely boil contaminated water—and rapid dehydration accelerates microcystin liver and kidney toxicity.")
 
-st.header('Raw Phosphorus Data and Charts')  
+st.header('📉 Raw Phosphorus Data and Charts')  
 with st.expander('Sudbury Lakes Data'):
   st.write('**Raw Phosphorus Levels**')
   df = pd.read_csv('https://raw.githubusercontent.com/strwbmvshroom/AquaTherm/refs/heads/master/LPP_Total_Phosphorus_2025.csv', encoding = 'latin1')
@@ -156,8 +156,6 @@ with col3:
     else:
       st.write(' ')
       st.header(":green[LOW RISK]")
-
-
 
 st.write('')
 st.write('')
