@@ -24,5 +24,5 @@
 ## Resources Used for App Integration
 
 This is filler text, please replace this with a explanatory text about further relevant resources for this repo
-- Resource 1: Ontario Lakes Phosphorus Levels - [(https://data.ontario.ca/en/dataset/ontario-lake-partner/resource/1a36234b-3b97-451c-8965-0050e7f283cf)]
-- Resource 2: SciKit Learner Random Forest Classifier - [(https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html)]
+- Resource 1: Ontario Lakes Phosphorus Levels - https://data.ontario.ca/en/dataset/ontario-lake-partner/resource/1a36234b-3b97-451c-8965-0050e7f283cf
+- Resource 2: SciKit Learner Random Forest Classifier - https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html
