@@ -100,7 +100,7 @@ st.info('Based on user inputs, here are the calculated risks for cyanobacterial 
 col1, col2, col3 = st.columns(3)
 with col1:
   with st.container(border = True, height = 160):
-    st.write('AquaTherm Bloom Forecast')
+    st.write('AquaTherm Bloom Forecast Percentage')
     st.header(f"{bloom_prediction}%")
 
 clinical_risk = 0
@@ -137,7 +137,7 @@ if clinical_risk > 100:
 
 with col2:
   with st.container(border = True, height = 160):
-    st.write('Clinical Patient Risk')
+    st.write('Clinical Patient Risk Percentage')
     st.write(' ')
     st.header(f"{clinical_risk} %")
 
@@ -145,13 +145,19 @@ with col3:
   with st.container(border = True, height = 160):
     st.write('Degree of Risk')
     
-    if bloom_prediction > 75.0 and bloom_prediction <= 100.0:
-      st.header(":red[HIGH RISK]")
-    elif bloom_prediction <= 75.0 and bloom_prediction >= 50.0:
+    if bloom_prediction >= 60.0 and bloom_prediction <= 100.0 and clinical_risk >= 60 and clinical_risk <= 100:
+      st.header(":red[CRITICAL RISK]")
+    elif bloom_prediction >= 60.0 and bloom_prediction <= 100.0 or clinical_risk >= 60 and clinical_risk <= 100:
+      st.header(":yellow[HIGH RISK]")
+    elif bloom_prediction >= 30.0 or clinical_risk >= 30:
       st.header(":yellow[MODERATE RISK]")
     else:
       st.header(":green[LOW RISK]")
 
+
+
+st.write('')
+st.write('')
 st.write('')
 st.write('This application is still in the development phase and will further be engineered for improved machine learning accuracy, custom features, and other crucial calculations including economic costs.')
   
