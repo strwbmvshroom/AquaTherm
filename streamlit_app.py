@@ -48,6 +48,7 @@ with st.sidebar:
     numeric_col = pd.to_numeric(lake_phosphorus['Total Phosphorus 1 (ug/L)'], errors = 'coerce')
     avg_phos = numeric_col.mean()
     st.write('Lake Phosphorus Levels')
+   
     if pd.isna(avg_phos):
         st.write('No reading recorded')
     else:
@@ -127,6 +128,12 @@ elif humidity >= 30 and humidity <=34:
   clinical_risk = clinical_risk + 12
 else:
   clinical_risk = clinical_risk + 0
+
+for meds in medications:
+  clinical_risk = clinical_risk + 10
+
+if clinical_risk > 100:
+  clinical_risk = 100
 
 with col2:
   with st.container(border = True, height = 160):
