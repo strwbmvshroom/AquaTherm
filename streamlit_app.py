@@ -150,6 +150,6 @@ with col3:
       st.header(":yellow[MODERATE RISK]")
     else:
       st.header(":green[LOW RISK]")
-
-st.write('This application will further be engineered for improved machine learning accuracy, custom features, and other crucial calculations including economic costs.')
+st.write('')
+st.write('This application is still in the development phase and will further be engineered for improved machine learning accuracy, custom features, and other crucial calculations including economic costs.')
   
