@@ -21,9 +21,8 @@
 
 * **🏢 Municipal Engineering & Policy Simulator (``):** An interactive cost-benefit sandbox allowing planners to model how expanding urban tree canopy, cutting watershed phosphorus runoff, and deploying portable filtration/cooling kits reduce emergency department visits and healthcare costs.
 
-## Further Reading
+## Resources Used for App Integration
 
 This is filler text, please replace this with a explanatory text about further relevant resources for this repo
-- Resource 1
-- Resource 2
-- Resource 3
+- Resource 1: Ontario Lakes Phosphorus Levels - [(https://data.ontario.ca/en/dataset/ontario-lake-partner/resource/1a36234b-3b97-451c-8965-0050e7f283cf)]
+- Resource 2: SciKit Learner Random Forest Classifier - [(https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html)]
